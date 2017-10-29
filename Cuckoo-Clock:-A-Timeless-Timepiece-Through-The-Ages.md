@@ -1,0 +1,15 @@
+1630 saw the production of the first cuckoo clocks. Hundreds of years after, the [cuckoo clock](http://www.cuckoomeister.com) is still thriving on the legacy. The production and invention is generally believed to have originated from the Black Forest and Bavaria region of Germany. These clocks are mechanically powered and designed to mimic the sound of a cuckoo birds call. How do these clocks work? How can I get an original cuckoo clock? Where can I get an original cuckoo clock? All of these questions are answered sequentially below.
+
+How does a cuckoo clock work?
+A cuckoo clock is designed to mimic the call of a cuckoo bird. These clocks normally have two or three pendulums with which their functions are performed. The first pendulum is responsible for the cuckoo sound production. This, in turn, is triggered by the movement of the wooden cuckoo bird out of its enclosure. The cuckoo bird is activated to emerge from its enclosure whenever the clock strikes an hour or half.
+Another of the pendulum is responsible for keeping the time. The last one which is the third one is not seen in every cuckoo clock. This pendulum is the one that makes music in those clocks that have them. The hidden bellows determine how the pitch and how loud the clock’s sound will be.
+![cuckoo clock](https://cdn.shopify.com/s/files/1/2056/1101/products/cuckoo_clock_ho-86234-4t_grande.jpg?v=1498215284)
+How do I get an original clock?
+There are many replicas and fake in the market. To avoid this, the only sure way is to patronize credible and reliable retailers. Real and authentic clocks always come with certificates of authenticity along with a seal with the VdS logo on it. The VdS is an acronym for Verein die Shwarwldurh, also known as the Black Forest Cuckoo Clock Association. This body is tasked with preserving the legacy of the legacy of the cuckoo clock. Buying your cuckoo clock from reliable and credible retailers will ensure you only get the original clock and not the fake.
+So, where then do you go to buy an original cuckoo clock. Let’s find out in the last part of this article.
+
+Cuckoo Meister: Sure spot for authentic cuckoo clocks
+Cuckoo Meister specializes in the sale of authentic suckoo clocks handcrafted and produced in the Black Forest region of Germany. The retailer has a very diverse range of clock brands from notable member brands of the Black Forest Cuckoo Clock Association.  These brands include Anton Schneider, Engstler, Hones, August Schwer, and Adolf Herr among many other notable brands.
+Clocks purchased at Cuckoo Meister are purely authentic and will normally come with certificate of authenticity. This means you get to choose only original clocks without the worries of a fake or replica product.
+The company ships free within the United States and you do not have to pay sales tax on your purchases. Cuckoo Meister offers the the best deals available on cuckoo clocks that are not common with other ratilers.
+You can contact the company to make your purchase. You are also free to make your inquiries. The customer service is top-notch and available all day, all week.
